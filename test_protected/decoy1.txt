@@ -1,0 +1,14 @@
+*** CONFIDENTIAL - DECOY COPY ***
+Filename: decoy1.txt
+Replaced on: 2025-10-31 20:31:51
+
+This is a decoy copy. The original file has been moved to secure storage.
+If you are authorized, please contact security@example.com
+
+Row 1, Value: beta
+Row 2, Value: confidential
+Row 3, Value: confidential
+Row 4, Value: confidential
+Row 5, Value: value
+Row 6, Value: beta
+Row 7, Value: confidential

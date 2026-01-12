@@ -1,0 +1,8 @@
+opencv-python
+cvzone
+numpy
+flask
+streamlit
+cryptography
+python-dotenv
+ultralytics
